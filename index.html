@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mekuu, aapke liye</title>
+<meta name="claude:search" content="A personal apology letter for Mekuu in Hinglish. Open an envelope, read the message, flip small cards, read three promises and choose a reply. Soft plum and rose design with falling petals.">
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7e9ef;--paper:#fffafc;--ink:#3d1f35;--rose:#b83265;--soft:#efc6d5;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#26121f;--paper:#351b2c;--ink:#fbe8f0;--rose:#ff8fb5;--soft:#6a3553;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#26121f;--paper:#351b2c;--ink:#fbe8f0;--rose:#ff8fb5;--soft:#6a3553;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Nunito,sans-serif;text-align:center}
+main{max-width:34rem;margin:auto;padding:2rem 1.2rem}
+h1,h2,.hand{font-family:Kalam,cursive;line-height:1.3}h2{margin-top:3rem}
+button{font:700 1rem Nunito,sans-serif;cursor:pointer;border:2px solid var(--rose);border-radius:2rem;padding:.7rem 1.4rem;background:none;color:var(--ink);margin:.3rem}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+#env{position:relative;width:min(18rem,90%);aspect-ratio:3/2;margin:18vh auto 0;display:block;padding:0;border:0;border-radius:.8rem;background:var(--paper);overflow:hidden;font-size:2rem;color:#fff;box-shadow:0 12px 30px #0003}
+#env::before,#env::after{content:'';position:absolute;inset:0;background:var(--soft)}
+#env::before{clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,50% 55%,0 100%);opacity:.55}
+#env::after{clip-path:polygon(0 0,100% 0,50% 58%);filter:brightness(.93)}
+#env span{position:absolute;z-index:1;left:50%;top:58%;translate:-50% -50%;width:3.4rem;height:3.4rem;line-height:3.4rem;border-radius:50%;background:var(--rose);color:var(--paper)}
+#letter{background:var(--paper);border-radius:.4rem;padding:1.5rem;text-align:left}
+.card{display:block;width:100%;border-radius:.8rem;margin:.6rem 0;background:var(--paper)}
+li{text-align:left;margin:.8rem 0}
+[hidden]{display:none}
+.p{position:fixed;top:-2rem;color:var(--rose);opacity:.5;pointer-events:none;animation:f 9s linear infinite}
+@keyframes f{to{transform:translateY(110vh) rotate(300deg)}}
+@media(prefers-reduced-motion:reduce){.p{display:none}}
+.pg{animation:in .7s}@keyframes in{from{opacity:0;transform:scale(.85) rotate(-2deg)}}
+#env{animation:beat 1.4s ease-in-out infinite}#env.open{animation:open .9s forwards}
+@keyframes beat{50%{transform:scale(1.07)}}@keyframes open{40%{transform:rotate(-8deg) scale(1.15)}to{transform:scale(2);opacity:0}}
+.card{transition:transform .25s;min-height:4.5rem}.card.flip{animation:flip .6s;background:var(--soft)}@keyframes flip{from{transform:rotateY(90deg)}}
+li{cursor:pointer;border:2px dashed var(--soft);border-radius:.8rem;padding:.7rem;list-style-position:inside}li.ok{border:2px solid var(--rose);background:var(--paper);animation:beat .5s}li.ok::after{content:' ♥';color:var(--rose)}
+.b{position:fixed;color:var(--rose);pointer-events:none;animation:b .9s ease-out forwards}@keyframes b{to{transform:translate(var(--x),var(--y)) scale(2);opacity:0}}
+@media(prefers-reduced-motion:reduce){.pg,#env,#env.open,.card.flip,li.ok{animation:none}.b{display:none}}
+</style>
+</head>
+<body>
+<main>
+<section id="start">
+<button id="env" aria-label="Lifafa kholiye"><span>♥</span></button>
+<h1>Mekuu, aapke liye kuch hai</h1>
+<p>Lifafe par tap kijiye.</p>
+</section>
+<div id="all" hidden>
+<h1 tabindex="-1" id="top">I’m sorry, Mekuu.</h1>
+<div id="letter">
+<p>Jo hua, uska mujhe sach mein dil se guilt hai. Mai hamesha se aapke side hi hoon, par us time ye dikhana bhi chahiye tha.</p>
+<p>Galti meri hai, maine starting ke message dekhe, par vo Anny ka nahi dekha, ki aapko 3 number likhke kah rahi hai. Vo 4 number jo Shiva ko bol rahi thi, maine vohi har baar usi ko samjha, wrna chup nhi rehta. Par ha mujhe love ko sirf tokna nahi chup kara dena tha.</p>
+<p>Sirf safai nahi, main poora maanta hoon, galti meri taraf se hui. Aap gussa ho, naraz ho, to aapka haq hai. Kar lo poora gussa, par maaf bhi kar do.</p>
+<p>Aap mere liye bahut important ho, in sab se, kisi se bhi zyada, Mekuu . ❤️</p>
+</div>
+<h2>Jo main kehna chahta hoon</h2>
+<p>Har card par tap kijiye.</p>
+<button class="card" data-t="Aapki feelings mere liye kabhi chhoti baat nahi, bahut maayne rakhti hain.">Mekuu</button>
+<button class="card" data-t="Aapki har baat, har naraazgi main bina interrupt kiye sunta hoon aur aage bhi sunta rahunga.">Cutu</button>
+<button class="card" data-t="Aapki smile mere liye bahut precious hai, Mekuu. ❤️">Gudiyaa</button>
+<h2>Mere 3 vaade</h2>
+<ol>
+<li>Jab bhi aapko meri zaroorat hogi, main hamesha aapke saath rahunga.</li>
+<li>Aapki baaton aur feelings ko priority dunga.</li>
+<li>Aapki poori baat sununga, bina beech mein bole aur bina apni safai diye.</li>
+</ol>
+<h2>Aab aapne maaf kar diya naa!</h2>
+<button class="ans" data-t="ThankyouU Mekuu 🌷. Ab mann mein koi doubt na rakhiyega, hum forever family hain 🫂🫶.">Haan</button>
+<button class="ans" data-t="Maan jaiye ab, ek ye galti maaf kar dijiye, Pleaseeee 🥺.">Nahin</button>
+<p class="hand" id="reply" aria-live="polite"></p>
+</div>
+</main>
+<script>
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+$('#env').onclick=()=>{$('#start').hidden=true;$('#all').hidden=false;$('#top').focus()};
+$$('.card').forEach(b=>{const n=b.textContent;b.onclick=()=>b.textContent=b.textContent===n?b.dataset.t:n});
+$$('.ans').forEach(b=>b.onclick=()=>$('#reply').textContent=b.dataset.t);
+for(let i=0;i<10;i++){const s=document.createElement('span');s.className='p';s.textContent='♥';s.setAttribute('aria-hidden','true');s.style.left=i*10+3+'%';s.style.animationDelay=-i*2.3%9+'s';document.body.append(s)}
+
+const all=$('#all'),pages=[];
+[...all.children].forEach(el=>{if(el.tagName==='H1'||el.tagName==='H2'){const d=document.createElement('div');d.className='pg';pages.push(d)}pages[pages.length-1].append(el)});
+all.append(...pages);pages.forEach((d,i)=>d.hidden=i>0);
+const btn=(t,parent)=>{const b=document.createElement('button');b.textContent=t;parent.append(b);return b};
+const next=i=>{const b=btn('Aage chaliye ♥',pages[i]);b.onclick=()=>{pages[i].hidden=true;pages[i+1].hidden=false;scrollTo(0,0)};return b};
+const ps=[...$$('#letter p')];ps.slice(1).forEach(p=>p.hidden=true);
+const n0=next(0);n0.hidden=true;
+const more=btn('Aur padhiye ♥',$('#letter'));let k=1;
+more.onclick=()=>{ps[k].hidden=false;ps[k].className+=' pg';if(++k===ps.length){more.hidden=true;n0.hidden=false}};
+next(1);
+const n2=next(2);n2.hidden=true;
+const hint=document.createElement('p');hint.textContent='Har vaade par tap karke pakka kijiye.';$('ol').before(hint);
+$$('li').forEach(li=>{li.tabIndex=0;li.onclick=()=>{li.classList.add('ok');if($$('li.ok').length===3)n2.hidden=false};li.onkeydown=e=>{if(e.key==='Enter')li.click()}});
+$$('.card').forEach(c=>c.addEventListener('click',()=>{c.classList.remove('flip');void c.offsetWidth;c.classList.add('flip')}));
+$('#env').onclick=()=>{$('#env').classList.add('open');setTimeout(()=>{$('#start').hidden=true;all.hidden=false;$('#top').focus()},800)};
+addEventListener('click',e=>{if(!e.clientX&&!e.clientY)return;for(let i=0;i<8;i++){const h=document.createElement('span');h.className='b';h.textContent='♥';h.style.left=e.clientX+'px';h.style.top=e.clientY+'px';h.style.setProperty('--x',Math.cos(i*.785)*70+'px');h.style.setProperty('--y',Math.sin(i*.785)*70+'px');document.body.append(h);setTimeout(()=>h.remove(),900)}});
+
+const bar=document.createElement('p');bar.setAttribute('aria-hidden','true');bar.style.cssText='font-size:1.6rem;color:var(--rose);letter-spacing:.4rem;margin:0';all.prepend(bar);
+const draw=()=>{const n=pages.findIndex(d=>!d.hidden);bar.textContent='\u2665'.repeat(n+1)+'\u2661'.repeat(pages.length-n-1)};
+draw();all.addEventListener('click',draw);
+const box=document.createElement('div');
+box.innerHTML='<p>Aap abhi kitna gussa hain? Slider khiskaiye.</p><div id="face" style="font-size:4rem">\ud83d\ude24</div><input id="mood" type="range" min="0" max="4" value="2" aria-label="Gussa kitna hai" style="width:80%;accent-color:var(--rose)"><p class="hand" id="say" aria-live="polite">Thoda gussa samajh aata hai.</p>';
+pages[3].querySelector('h2').before(box);
+$('#mood').oninput=e=>{const v=+e.target.value;$('#face').textContent=['\ud83d\ude0a','\ud83d\ude10','\ud83d\ude15','\ud83d\ude1f','\ud83d\ude21'][v];$('#say').textContent=['Sunkar accha laga, Cutu.','Theek hai, main sun raha hoon.','Thoda gussa samajh aata hai.','Aapka naraz hona jayaz hai.','Poora gussa karne ka haq hai, Gudiyaa.'][v]};
+
+const no=$$('.ans')[1];no.addEventListener('click',()=>{no.hidden=true;$$('.ans')[0].textContent='Acchaa, theek hai kardeti ek baar'});
+
+const song=new Audio('song.mp3');song.loop=true;
+$('#env').addEventListener('click',()=>song.play().catch(()=>{}));
+</script>
+</body>
+</html>
